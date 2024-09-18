@@ -1,7 +1,3 @@
-# **Commands and Usage**
-
----
-
 ### `/rule`
 - **Usage:** `</commands>`
 - **Description:** Manage and display server rules to players.
