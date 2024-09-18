@@ -1,3 +1,5 @@
+# **Welcome to JRules Wiki**
+
 **JRules** is a powerful Minecraft plugin designed to manage and display server rules effortlessly. This Wiki will guide you through installing, configuring, and using the plugin to enhance your Minecraft server.
 
 ---
