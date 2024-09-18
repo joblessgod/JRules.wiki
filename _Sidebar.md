@@ -1,8 +1,8 @@
-# JRules Wiki
+# **JRules Wiki**
 
 - [Home](Home)
-- [Features](Features)
-- [Commands and Usage](Commands-and-Usage)
-- [Configuration Guide](Configuration-Guide)
-- [Installation Instructions](Installation-Instructions)
-- [Support](Support)
+- [Features](Home#features)
+- [Commands](Home#commands)
+- [Configuration](Home#configuration)
+- [Installation](Home#installation)
+- [Support](Home#support)
