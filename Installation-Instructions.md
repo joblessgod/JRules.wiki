@@ -1,7 +1,3 @@
-# **Installation Instructions**
-
----
-
 ### Steps to Install:
 
 1. Download the **JRules** plugin from the [SpigotMC resource page](https://www.spigotmc.org/resources/jrules.119664/).
