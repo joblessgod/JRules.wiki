@@ -5,16 +5,6 @@
 
 ---
 
-## **Pages**
-
-- [Features](#features)  
-- [Commands](#commands)  
-- [Configuration](#configuration)  
-- [Installation](#installation)  
-- [Support](#support)
-
----
-
 ## **Features**
 - Command-based rule management.
 - Easy configuration via `config.yml`.
