@@ -1,7 +1,3 @@
-# **Configuration Guide**
-
----
-
 The `config.yml` file allows you to set and customize the rules displayed by the plugin.
 
 ### Example Configuration:
